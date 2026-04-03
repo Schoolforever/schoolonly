@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weloveschool | Home</title>
+    <style>
+        body, html { background: #000; margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; }
+        #game-frame { width: 100vw; height: 100vh; border: none; }
+    </style>
+</head>
+<body>
+
+    <iframe 
+        id="game-frame" 
+        src="https://playgama.com/export/game/hazmob-fps-online-shooter?clid=p_1ad7647c-3354-43b6-bd4f-94366ff31914&muted=1" 
+        allow="fullscreen; pointer-lock; accelerometer; keyboard" 
+        frameborder="0">
+    </iframe>
+
+    <script>
+        // EMERGENCY VANISH (Q KEY)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'q' || e.key === 'Q' || e.key === 'Escape') {
+                window.location.replace("https://classroom.google.com");
+            }
+        });
+
+        // Click to focus game without triggering audio permissions
+        window.addEventListener('click', () => {
+            document.getElementById('game-frame').focus();
+        });
+    </script>
+</body>
+</html>
